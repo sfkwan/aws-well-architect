@@ -296,7 +296,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="tcWVdJhgGNHW8DRVwm3k" name="API Design">
-    <mxGraphModel dx="1269" dy="786" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+    <mxGraphModel dx="1135" dy="790" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -307,7 +307,7 @@
           <mxGeometry height="40" width="100" x="440" y="430" as="geometry" />
         </mxCell>
         <mxCell id="tjClR3ne2XIEv-G7d8dD-3" parent="tjClR3ne2XIEv-G7d8dD-1" style="whiteSpace=wrap;html=1;rounded=1;arcSize=50;align=center;verticalAlign=middle;strokeWidth=1;autosize=1;spacing=4;treeFolding=1;treeMoving=1;newEdgeStyle=%7B%22edgeStyle%22%3A%22entityRelationEdgeStyle%22%2C%22startArrow%22%3A%22none%22%2C%22endArrow%22%3A%22none%22%2C%22segment%22%3A10%2C%22curved%22%3A1%2C%22sourcePerimeterSpacing%22%3A0%2C%22targetPerimeterSpacing%22%3A0%7D;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;" value="Handle a transaction involving other upstream services" vertex="1">
-          <mxGeometry height="50" width="125" x="580" y="425" as="geometry" />
+          <mxGeometry height="50" width="125" x="580" y="385" as="geometry" />
         </mxCell>
         <mxCell id="tjClR3ne2XIEv-G7d8dD-4" parent="tjClR3ne2XIEv-G7d8dD-1" style="whiteSpace=wrap;html=1;rounded=1;arcSize=50;align=center;verticalAlign=middle;strokeWidth=1;autosize=1;spacing=4;treeFolding=1;treeMoving=1;newEdgeStyle=%7B%22edgeStyle%22%3A%22entityRelationEdgeStyle%22%2C%22startArrow%22%3A%22none%22%2C%22endArrow%22%3A%22none%22%2C%22segment%22%3A10%2C%22curved%22%3A1%2C%22sourcePerimeterSpacing%22%3A0%2C%22targetPerimeterSpacing%22%3A0%7D;fillColor=#d5e8d4;strokeColor=#82b366;gradientColor=#97d077;" value="Open API" vertex="1">
           <mxGeometry height="30" width="80" x="320" y="290" as="geometry" />
@@ -376,43 +376,55 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="tjClR3ne2XIEv-G7d8dD-30" parent="tjClR3ne2XIEv-G7d8dD-1" style="whiteSpace=wrap;html=1;rounded=1;arcSize=50;align=center;verticalAlign=middle;strokeWidth=1;autosize=1;spacing=4;treeFolding=1;treeMoving=1;newEdgeStyle=%7B%22edgeStyle%22%3A%22entityRelationEdgeStyle%22%2C%22startArrow%22%3A%22none%22%2C%22endArrow%22%3A%22none%22%2C%22segment%22%3A10%2C%22curved%22%3A1%2C%22sourcePerimeterSpacing%22%3A0%2C%22targetPerimeterSpacing%22%3A0%7D;fillColor=#ffcd28;gradientColor=#ffa500;strokeColor=#d79b00;" value="Outbox pattern" vertex="1">
-          <mxGeometry height="30" width="110" x="745" y="335" as="geometry" />
+          <mxGeometry height="30" width="110" x="745" y="295" as="geometry" />
         </mxCell>
         <mxCell id="tjClR3ne2XIEv-G7d8dD-31" edge="1" parent="tjClR3ne2XIEv-G7d8dD-1" source="tjClR3ne2XIEv-G7d8dD-3" style="edgeStyle=entityRelationEdgeStyle;startArrow=none;endArrow=none;segment=10;curved=1;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="tjClR3ne2XIEv-G7d8dD-32" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="tjClR3ne2XIEv-G7d8dD-32" parent="tjClR3ne2XIEv-G7d8dD-1" style="whiteSpace=wrap;html=1;rounded=1;arcSize=50;align=center;verticalAlign=middle;strokeWidth=1;autosize=1;spacing=4;treeFolding=1;treeMoving=1;newEdgeStyle=%7B%22edgeStyle%22%3A%22entityRelationEdgeStyle%22%2C%22startArrow%22%3A%22none%22%2C%22endArrow%22%3A%22none%22%2C%22segment%22%3A10%2C%22curved%22%3A1%2C%22sourcePerimeterSpacing%22%3A0%2C%22targetPerimeterSpacing%22%3A0%7D;fillColor=#ffcd28;gradientColor=#ffa500;strokeColor=#d79b00;" value="Idempotency" vertex="1">
-          <mxGeometry height="30" width="100" x="745" y="375" as="geometry" />
+          <mxGeometry height="30" width="100" x="745" y="335" as="geometry" />
         </mxCell>
         <mxCell id="tjClR3ne2XIEv-G7d8dD-33" edge="1" parent="tjClR3ne2XIEv-G7d8dD-1" source="tjClR3ne2XIEv-G7d8dD-3" style="edgeStyle=entityRelationEdgeStyle;startArrow=none;endArrow=none;segment=10;curved=1;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="tjClR3ne2XIEv-G7d8dD-34" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="tjClR3ne2XIEv-G7d8dD-34" parent="tjClR3ne2XIEv-G7d8dD-1" style="whiteSpace=wrap;html=1;rounded=1;arcSize=50;align=center;verticalAlign=middle;strokeWidth=1;autosize=1;spacing=4;treeFolding=1;treeMoving=1;newEdgeStyle=%7B%22edgeStyle%22%3A%22entityRelationEdgeStyle%22%2C%22startArrow%22%3A%22none%22%2C%22endArrow%22%3A%22none%22%2C%22segment%22%3A10%2C%22curved%22%3A1%2C%22sourcePerimeterSpacing%22%3A0%2C%22targetPerimeterSpacing%22%3A0%7D;fillColor=#ffcd28;gradientColor=#ffa500;strokeColor=#d79b00;" value="Integrate resilence4jj" vertex="1">
-          <mxGeometry height="30" width="140" x="745" y="475" as="geometry" />
+        <mxCell id="tjClR3ne2XIEv-G7d8dD-34" parent="tjClR3ne2XIEv-G7d8dD-1" style="whiteSpace=wrap;html=1;rounded=1;arcSize=50;align=center;verticalAlign=middle;strokeWidth=1;autosize=1;spacing=4;treeFolding=1;treeMoving=1;newEdgeStyle=%7B%22edgeStyle%22%3A%22entityRelationEdgeStyle%22%2C%22startArrow%22%3A%22none%22%2C%22endArrow%22%3A%22none%22%2C%22segment%22%3A10%2C%22curved%22%3A1%2C%22sourcePerimeterSpacing%22%3A0%2C%22targetPerimeterSpacing%22%3A0%7D;fillColor=#FFCD28;gradientColor=light-dark(#ffc41f, #a05300);strokeColor=#d79b00;" value="Integrate resilence4jj" vertex="1">
+          <mxGeometry height="30" width="140" x="745" y="435" as="geometry" />
         </mxCell>
         <mxCell id="tjClR3ne2XIEv-G7d8dD-35" edge="1" parent="tjClR3ne2XIEv-G7d8dD-1" source="tjClR3ne2XIEv-G7d8dD-34" style="edgeStyle=entityRelationEdgeStyle;startArrow=none;endArrow=none;segment=10;curved=1;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="tjClR3ne2XIEv-G7d8dD-36" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="tjClR3ne2XIEv-G7d8dD-36" parent="tjClR3ne2XIEv-G7d8dD-1" style="whiteSpace=wrap;html=1;rounded=1;arcSize=50;align=center;verticalAlign=middle;strokeWidth=1;autosize=1;spacing=4;treeFolding=1;treeMoving=1;newEdgeStyle=%7B%22edgeStyle%22%3A%22entityRelationEdgeStyle%22%2C%22startArrow%22%3A%22none%22%2C%22endArrow%22%3A%22none%22%2C%22segment%22%3A10%2C%22curved%22%3A1%2C%22sourcePerimeterSpacing%22%3A0%2C%22targetPerimeterSpacing%22%3A0%7D;fillColor=#f5f5f5;gradientColor=#b3b3b3;strokeColor=#666666;" value="circuit breaking" vertex="1">
-          <mxGeometry height="30" width="110" x="925" y="415" as="geometry" />
+          <mxGeometry height="30" width="110" x="925" y="375" as="geometry" />
         </mxCell>
         <mxCell id="tjClR3ne2XIEv-G7d8dD-37" edge="1" parent="tjClR3ne2XIEv-G7d8dD-1" source="tjClR3ne2XIEv-G7d8dD-34" style="edgeStyle=entityRelationEdgeStyle;startArrow=none;endArrow=none;segment=10;curved=1;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="tjClR3ne2XIEv-G7d8dD-38" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="tjClR3ne2XIEv-G7d8dD-38" parent="tjClR3ne2XIEv-G7d8dD-1" style="whiteSpace=wrap;html=1;rounded=1;arcSize=50;align=center;verticalAlign=middle;strokeWidth=1;autosize=1;spacing=4;treeFolding=1;treeMoving=1;newEdgeStyle=%7B%22edgeStyle%22%3A%22entityRelationEdgeStyle%22%2C%22startArrow%22%3A%22none%22%2C%22endArrow%22%3A%22none%22%2C%22segment%22%3A10%2C%22curved%22%3A1%2C%22sourcePerimeterSpacing%22%3A0%2C%22targetPerimeterSpacing%22%3A0%7D;fillColor=#f5f5f5;gradientColor=#b3b3b3;strokeColor=#666666;" value="timeout" vertex="1">
-          <mxGeometry height="30" width="70" x="925" y="455" as="geometry" />
+          <mxGeometry height="30" width="70" x="925" y="415" as="geometry" />
         </mxCell>
         <mxCell id="tjClR3ne2XIEv-G7d8dD-39" edge="1" parent="tjClR3ne2XIEv-G7d8dD-1" source="tjClR3ne2XIEv-G7d8dD-34" style="edgeStyle=entityRelationEdgeStyle;startArrow=none;endArrow=none;segment=10;curved=1;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="tjClR3ne2XIEv-G7d8dD-40" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="tjClR3ne2XIEv-G7d8dD-40" parent="tjClR3ne2XIEv-G7d8dD-1" style="whiteSpace=wrap;html=1;rounded=1;arcSize=50;align=center;verticalAlign=middle;strokeWidth=1;autosize=1;spacing=4;treeFolding=1;treeMoving=1;newEdgeStyle=%7B%22edgeStyle%22%3A%22entityRelationEdgeStyle%22%2C%22startArrow%22%3A%22none%22%2C%22endArrow%22%3A%22none%22%2C%22segment%22%3A10%2C%22curved%22%3A1%2C%22sourcePerimeterSpacing%22%3A0%2C%22targetPerimeterSpacing%22%3A0%7D;fillColor=#f5f5f5;gradientColor=#b3b3b3;strokeColor=#666666;" value="retry" vertex="1">
-          <mxGeometry height="30" width="50" x="925" y="495" as="geometry" />
+          <mxGeometry height="30" width="50" x="925" y="455" as="geometry" />
         </mxCell>
         <mxCell id="tjClR3ne2XIEv-G7d8dD-41" edge="1" parent="tjClR3ne2XIEv-G7d8dD-1" source="tjClR3ne2XIEv-G7d8dD-34" style="edgeStyle=entityRelationEdgeStyle;startArrow=none;endArrow=none;segment=10;curved=1;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="tjClR3ne2XIEv-G7d8dD-42" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="tjClR3ne2XIEv-G7d8dD-42" parent="tjClR3ne2XIEv-G7d8dD-1" style="whiteSpace=wrap;html=1;rounded=1;arcSize=50;align=center;verticalAlign=middle;strokeWidth=1;autosize=1;spacing=4;treeFolding=1;treeMoving=1;newEdgeStyle=%7B%22edgeStyle%22%3A%22entityRelationEdgeStyle%22%2C%22startArrow%22%3A%22none%22%2C%22endArrow%22%3A%22none%22%2C%22segment%22%3A10%2C%22curved%22%3A1%2C%22sourcePerimeterSpacing%22%3A0%2C%22targetPerimeterSpacing%22%3A0%7D;fillColor=#f5f5f5;gradientColor=#b3b3b3;strokeColor=#666666;" value="bulkhead" vertex="1">
-          <mxGeometry height="30" width="80" x="925" y="535" as="geometry" />
+          <mxGeometry height="30" width="80" x="925" y="495" as="geometry" />
+        </mxCell>
+        <mxCell id="dQvtXghCyeFQ1Cn-TD1E-9" parent="tjClR3ne2XIEv-G7d8dD-1" style="whiteSpace=wrap;html=1;rounded=1;arcSize=50;align=center;verticalAlign=middle;strokeWidth=1;autosize=1;spacing=4;treeFolding=1;treeMoving=1;newEdgeStyle=%7B%22edgeStyle%22%3A%22entityRelationEdgeStyle%22%2C%22startArrow%22%3A%22none%22%2C%22endArrow%22%3A%22none%22%2C%22segment%22%3A10%2C%22curved%22%3A1%2C%22sourcePerimeterSpacing%22%3A0%2C%22targetPerimeterSpacing%22%3A0%7D;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;" value="Distributed Locking" vertex="1">
+          <mxGeometry height="30" width="130" x="580" y="575" as="geometry" />
+        </mxCell>
+        <mxCell id="dQvtXghCyeFQ1Cn-TD1E-10" edge="1" parent="tjClR3ne2XIEv-G7d8dD-1" source="tjClR3ne2XIEv-G7d8dD-2" style="edgeStyle=entityRelationEdgeStyle;startArrow=none;endArrow=none;segment=10;curved=1;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="dQvtXghCyeFQ1Cn-TD1E-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dQvtXghCyeFQ1Cn-TD1E-11" parent="tjClR3ne2XIEv-G7d8dD-1" style="whiteSpace=wrap;html=1;rounded=1;arcSize=50;align=center;verticalAlign=middle;strokeWidth=1;autosize=1;spacing=4;treeFolding=1;treeMoving=1;newEdgeStyle=%7B%22edgeStyle%22%3A%22entityRelationEdgeStyle%22%2C%22startArrow%22%3A%22none%22%2C%22endArrow%22%3A%22none%22%2C%22segment%22%3A10%2C%22curved%22%3A1%2C%22sourcePerimeterSpacing%22%3A0%2C%22targetPerimeterSpacing%22%3A0%7D;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;" value="Optimistic Locking" vertex="1">
+          <mxGeometry height="30" width="120" x="580" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="dQvtXghCyeFQ1Cn-TD1E-12" edge="1" parent="tjClR3ne2XIEv-G7d8dD-1" source="tjClR3ne2XIEv-G7d8dD-2" style="edgeStyle=entityRelationEdgeStyle;startArrow=none;endArrow=none;segment=10;curved=1;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="dQvtXghCyeFQ1Cn-TD1E-11" value="">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
